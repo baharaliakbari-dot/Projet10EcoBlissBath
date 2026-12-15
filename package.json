@@ -1,0 +1,6 @@
+{
+  "devDependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "cypress": "^16.5.1"
+  }
+}
